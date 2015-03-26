@@ -38,9 +38,9 @@ Public should be able to search, view, and download legislation, agendas, and mi
 * add: statuses can be created/edited/destroyed
 
 ***
-## Upcoming: People and Voting
+### Upcoming: People and Voting
 
-### Feature: People Exist and can be Manipulated
+#### Feature: People Exist and can be Manipulated
 
 As a user,
 I would like to be able to see what people were involved in different legislative processs (sponsorship, membership, voting, attendance)
@@ -55,7 +55,7 @@ I would like to manage people on the site
 In order to accurately show the proceedings of the council.
 
 
-### Feature: People Sponsor Legislation
+#### Feature: People Sponsor Legislation
 
 As the City Clerk,
 I would like to be able to fill in bill sponsors before the meeting
@@ -67,7 +67,7 @@ I would like to be able to select Council President at the request of the Mayor 
 In order to accurately reflect those legislations
 
 
-### Feature: People Attend Meetings
+#### Feature: People Attend Meetings
 
 As the City Clerk,
 I would like to take attendance at meetings
@@ -82,7 +82,7 @@ I would like to see the attendance of a meeting on the minutes
 In order to know who was at a meeting
 
 
-### Voting
+#### Feature: People Vote on Legislation in Meetings
 
 As the City Clerk,
 I would like to select a roll-call vote
