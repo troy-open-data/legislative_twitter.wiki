@@ -8,87 +8,86 @@ At the moment, since the 1.0.0-alpha has not yet been released, the purpose of t
 ## 1.0.0-alpha
 Public should be able to search, view, and download legislation, agendas, and minutes; they should be able to see meetings, organizations, and status. Clerk should be able to easily generate agendas from legislation as well as perform any tasks needed to that legislation during the meetings.
 
-### General Features
-* Heroku build information and links to the edge/stable site now live in the footer
-* Side and top navigation now include useful links
-* "Admin" toggle helps users visualize the difference between pages for an admin and non-admin
-* "Create new" menus in both the side and top navigation
-* Links to the meetings, legislations, organizations, and statuses index pages
+A Site Guest
+-  can browse bills
+-  can browse meetings
+-  can browse organizations
+-  can browse officials
+-  can search for bills
 
-### Legislation
-* **add: basic functionality** - Can create, edit, view, and archive legislation.
-* add: legislation has a short title for display
-* **add: versioning** - All updates to legislation are saved in the database. This allows the user to revert to previous versions of the legislation.
-* **add: attachments** - Legislation can have many attachments <1megabyte and of the jpg, png, or pdf format.
-* **add: pdf download** - Can download PDF report of the legislation with the option of with or without attachments.
+A Council Member
+-  can update their profile
+-  can create a bill
 
-### Meetings
-* add: meetings can be created/edited/destroyed
-* add: legislation can be added to a meeting via folios
-* add: meetings can be started after the meeting start time, which allows taking notes, recording votes, and marking sponsors for each piece of legislation
-* add: meeting details page shows pertinent details for a meeting, including meta-information (who, where, when) as well as legislation on the docket
-* add: agendas and minutes can be viewed as an html page or downloaded as a pdf
-* add: agendas and minutes can be marked as draft or approved, which changes how they appear on the page and on the PDF download
+A Bill Author
+-  can queue a bill for a first committee
+-  can edit a bill before it reaches a committee
+-  can soft-delete a bill before it reaches a committee
 
-### Organizations
-* add: organizations can be created/edited/destroyed
-* add: meetings on the index page are grouped by organization
+The City Clerk, Assistant to the Clerk, and Counsel/Legal
+-  can do any action available to any other user
+-  can manage permissions
+-  can manage user roles
+-  can take minutes at a meeting
 
-### Statuses
-* add: statuses can be created/edited/destroyed
+A Committee Chair
+-  can approve the agenda for their committee
+-  can edit their committee information
+-  can approve the minutes for their committee
+-  can add a queued bill to the docket
 
 ***
-### Upcoming: People and Voting
+### Completed: People and Voting
 
-#### Feature: People Exist and can be Manipulated
+#### ~~Feature: People Exist and can be Manipulated~~
 
-As a user,
+~~As a user,
 I would like to be able to see what people were involved in different legislative processs (sponsorship, membership, voting, attendance)
-So that I can better understand the roles and actions of my elected officials
+So that I can better understand the roles and actions of my elected officials~~
 
-As a user,
+~~As a user,
 I would like to be able to see an overview of a person, including a brief profile and some sponsorship information
-In order to better understand who is representing me
+In order to better understand who is representing me~~
 
-As an administrator,
+~~As an administrator,
 I would like to manage people on the site
-In order to accurately show the proceedings of the council.
+In order to accurately show the proceedings of the council.~~
 
 
-#### Feature: People Sponsor Legislation
+#### ~~Feature: People Sponsor Legislation~~
 
-As the City Clerk,
+~~As the City Clerk,
 I would like to be able to fill in bill sponsors before the meeting
 And I would like to be able to edit bill sponsors during the meeting
-In order to reflect the current process of adding sponsors.
+In order to reflect the current process of adding sponsors.~~
 
-As the City Clerk,
+~~As the City Clerk,
 I would like to be able to select Council President at the request of the Mayor as a sponsor
-In order to accurately reflect those legislations
+In order to accurately reflect those legislations~~
 
 
-#### Feature: People Attend Meetings
+#### ~~Feature: People Attend Meetings~~
 
-As the City Clerk,
+~~As the City Clerk,
 I would like to take attendance at meetings
-So that I can have on record council participation.
+So that I can have on record council participation.~~
 
-As the City Clerk,
+~~As the City Clerk,
 I would like the correct people to show up as options in the correct meetings based on committee membership
-In order to not distract me with irrelevant information.
+In order to not distract me with irrelevant information.~~
 
-As a user,
+~~As a user,
 I would like to see the attendance of a meeting on the minutes
-In order to know who was at a meeting
+In order to know who was at a meeting~~
 
 
-#### Feature: People Vote on Legislation in Meetings
+#### ~~Feature: People Vote on Legislation in Meetings~~
 
-As the City Clerk,
+~~As the City Clerk,
 I would like to select a roll-call vote
 Or I would like to select a non-roll-call vote
-So that various types of votes can be recorded
+So that various types of votes can be recorded~~
 
-As the City Clerk conducting a roll-call vote,
+~~As the City Clerk conducting a roll-call vote,
 I would like to be able to select "all" and "none" easily
-So that voting can be done quickly
+So that voting can be done quickly~~
